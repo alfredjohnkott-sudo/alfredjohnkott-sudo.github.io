@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="My Articles and Technology Feed – Alfred John." />
+  <meta name="author" content="Alfred John" />
+  <title>Alfred John | Articles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+<div class="ambient" aria-hidden="true"><span></span><span></span></div>
+<header class="site-header">
+  <div class="nav-shell">
+    <a class="brand" href="index.html" aria-label="Alfred John home">Alfred John</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-menu">
+      <a href="index.html">Home</a>
+      <a href="profile.html">Profile</a>
+      <a href="cv.html">CV</a>
+      <a href="education.html">Education</a>
+      <a href="projects.html">Projects</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="articles.html">Articles</a>
+      <a href="weather.html">Weather</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="page-hero">
+  <div class="wrap narrow reveal">
+    <p class="eyebrow">TECH READING</p>
+    <h1>My Articles</h1>
+    <p>
+      A live Technology Feed pulled from the
+      <a href="https://dev.to" target="_blank" rel="noopener noreferrer">DEV Community API</a>.
+      Featuring recent JavaScript and web development articles.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+
+    <div class="section-head reveal">
+      <p class="eyebrow">TECHNOLOGY FEED</p>
+      <h2>My Articles / Technology Feed</h2>
+      <p>Articles are fetched live from DEV.to using the public API.</p>
+    </div>
+
+    <!-- Articles are injected here by js/script.js (fetchArticles) -->
+    <div id="articles-list" class="articles-list">
+      <p class="articles-loading">Loading articles…</p>
+    </div>
+
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p>&copy; 2026 Alfred John. Personal portfolio.</p>
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+<script src="js/effects.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
