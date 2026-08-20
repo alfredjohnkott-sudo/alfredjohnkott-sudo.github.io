@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gallery of Alfred John's personal portfolio.">
+  <meta name="author" content="Alfred John">
+  <title>Alfred John | Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Background effect -->
+  <div class="ambient" aria-hidden="true">
+    <span></span>
+    <span></span>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="index.html">Alfred John</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="primary-nav" id="primary-menu">
+        <a href="index.html">Home</a>
+        <a href="profile.html">Profile</a>
+        <a href="cv.html">CV</a>
+        <a href="education.html">Education</a>
+        <a href="projects.html">Projects</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Gallery Heading -->
+    <section class="page-hero gallery-heading">
+      <div class="wrap narrow reveal">
+        <p class="eyebrow">MY COLLECTION</p>
+        <h1>Gallery</h1>
+        <p>A collection of selected moments, memories and experiences.</p>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section gallery-section">
+      <div class="wrap">
+
+        <div class="section-head reveal">
+          <p class="eyebrow">SELECTED PHOTOS</p>
+          <h2>Moments worth remembering.</h2>
+        </div>
+
+        <!-- Featured + stacked pair (top row) -->
+        <div class="gallery-grid">
+
+          <!-- Image 1 – featured / prominent -->
+          <button class="gallery-item gallery-featured reveal" type="button"
+            data-full="images/gallery-1.png" data-caption="Gallery moment">
+            <img src="images/gallery-1.png" alt="Gallery image 1" loading="eager">
+          </button>
+
+          <!-- Right column: two stacked images -->
+          <div class="gallery-stack">
+            <button class="gallery-item reveal delay-1" type="button"
+              data-full="images/gallery-2.png" data-caption="Gallery moment">
+              <img src="images/gallery-2.png" alt="Gallery image 2" loading="lazy">
+            </button>
+            <button class="gallery-item reveal delay-2" type="button"
+              data-full="images/gallery-3.png" data-caption="Gallery moment">
+              <img src="images/gallery-3.png" alt="Gallery image 3" loading="lazy">
+            </button>
+          </div>
+
+        </div><!-- /gallery-grid -->
+
+        <!-- Lower row: three equal images -->
+        <div class="gallery-row">
+          <button class="gallery-item reveal" type="button"
+            data-full="images/gallery-4.png" data-caption="Gallery moment">
+            <img src="images/gallery-4.png" alt="Gallery image 4" loading="lazy">
+          </button>
+          <button class="gallery-item reveal delay-1" type="button"
+            data-full="images/gallery-5.png" data-caption="Gallery moment">
+            <img src="images/gallery-5.png" alt="Gallery image 5" loading="lazy">
+          </button>
+          <button class="gallery-item reveal delay-2" type="button"
+            data-full="images/gallery-6.png" data-caption="Gallery moment">
+            <img src="images/gallery-6.png" alt="Gallery image 6" loading="lazy">
+          </button>
+        </div><!-- /gallery-row -->
+
+      </div>
+    </section>
+
+    <!-- Image Lightbox -->
+    <div class="lightbox" data-lightbox hidden>
+      <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close image preview">
+        &times;
+      </button>
+      <img src="" alt="" data-lightbox-img>
+      <p data-lightbox-caption></p>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>&copy; 2026 Alfred John. Personal portfolio.</p>
+      <a href="contact.html">Contact</a>
+    </div>
+  </footer>
+
+  <script src="js/effects.js"></script>
+
+</body>
+</html>

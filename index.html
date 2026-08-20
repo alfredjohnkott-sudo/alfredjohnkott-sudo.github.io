@@ -1,10 +1,78 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" class="no-js">
 <head>
-    <title>My GitHub Website</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio website of Alfred John, AI and Data Science student." />
+  <meta name="author" content="Alfred John" />
+  <title>Alfred John | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-    <h1>Welcome to My Website!</h1>
-    <p>This page is hosted entirely on GitHub Pages.</p>
+<div class="ambient" aria-hidden="true"><span></span><span></span></div>
+<header class="site-header">
+  <div class="nav-shell">
+    <a class="brand" href="index.html" aria-label="Alfred John home">Alfred John</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="primary-nav" id="primary-menu">
+      <a href="index.html">Home</a>
+      <a href="profile.html">Profile</a>
+      <a href="cv.html">CV</a>
+      <a href="education.html">Education</a>
+      <a href="projects.html">Projects</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal">
+      <p class="eyebrow">AI and Data Science Student</p>
+      <h1>Alfred John</h1>
+      <p class="lead">Learning to build calm, useful digital experiences with data, intelligence and thoughtful design.</p>
+      <div class="button-row">
+        <a class="btn btn-primary" href="profile.html">Explore Profile</a>
+        <a class="btn btn-quiet" href="projects.html">Selected Work</a>
+      </div>
+      <p class="greeting" data-greeting></p>
+    </div>
+    <div class="identity-visual reveal delay-1" data-parallax-card aria-hidden="true">
+      <div class="orb orb-large"></div>
+      <div class="orb orb-small"></div>
+      <div class="glass-mark">
+        <span>AJ</span>
+        <i></i>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section airy">
+  <div class="wrap intro-row">
+    <div class="section-head reveal">
+      <p class="eyebrow">Focus</p>
+      <h2>Simple work, careful thinking.</h2>
+    </div>
+    <div class="focus-list reveal delay-1">
+      <p><strong>Artificial Intelligence</strong> Exploring intelligent systems through academic and personal learning.</p>
+      <p><strong>Data Science</strong> Working with Python, analysis and visualization to understand patterns.</p>
+      <p><strong>Web Development</strong> Building responsive pages with clean structure and smooth interaction.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <p>&copy; 2026 Alfred John. Personal portfolio.</p>
+    <a href="contact.html">Contact</a>
+  </div>
+</footer>
+<script src="js/effects.js"></script>
 </body>
 </html>
